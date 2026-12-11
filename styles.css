@@ -386,36 +386,31 @@ html[data-theme="dark"] .contact-section{background:#23483f}
 .strip-achievements>a.achievement:hover{background:var(--tint)}
 .strip-achievements>a.achievement strong{font-size:32px;color:var(--ink)}
 .strip-achievements>a.achievement span{color:var(--muted);font-size:11px;line-height:1.5;margin:0}
-.academic-profile{padding-bottom:65px}
-.academic-profile+#news{padding-top:60px}
-.profile-layout{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:60px;align-items:start}
-.profile-bio p{font-size:14px;line-height:1.9;color:var(--muted);margin:0 0 20px}
-.profile-bio strong{color:var(--ink)}
-.profile-bio p a{color:var(--green);text-decoration-color:var(--accent);text-underline-offset:4px}
-.profile-bio .profile-funding{border-top:1px solid var(--line);padding-top:18px;font-size:12px}
-.profile-interests{background:var(--paper);border:1px solid var(--line);padding:29px}
-.profile-interests h3{font-family:'Newsreader',Georgia,serif;font-size:32px;font-weight:400;line-height:1.1;letter-spacing:-.025em;margin:0 0 16px}
-.profile-interests ul{list-style:none;margin:0 0 22px;padding:0}
-.profile-interests li{font-size:13px;color:var(--ink);line-height:1.55;padding:11px 0;border-top:1px solid var(--line)}
-.profile-interests li:last-child{border-bottom:1px solid var(--line)}
-.profile-interests .text-link{font-size:12px}
-.profile-links{display:flex;flex-wrap:wrap;gap:10px 22px;border-top:1px solid var(--line);margin-top:24px;padding-top:16px}
-.profile-links a{font-size:12px;font-weight:600;color:var(--green);text-decoration:none}
-.profile-links a span{color:var(--accent)}
-@media(max-width:1100px){.profile-layout{gap:35px}.strip-achievements>a.achievement{padding:18px 16px}}
+
+/* The complete academic biography belongs in the opening hero. */
+.hero.hero-with-bio{grid-template-columns:minmax(0,1fr) minmax(190px,260px);gap:clamp(32px,5vw,76px);align-items:start;min-height:0}
+.hero-with-bio .hero-image-wrap{align-self:start;margin-top:55px}
+.hero-with-bio h1{margin-bottom:28px}
+.hero-bio{max-width:850px}
+.hero-bio p{font-size:15px;line-height:1.8;color:var(--muted);margin:0 0 17px}
+.hero-bio strong{color:var(--ink)}
+.hero-bio a{color:var(--green);text-decoration-color:var(--accent);text-underline-offset:3px}
+.hero-bio .profile-funding{margin-bottom:0}
+.hero-with-bio .hero-actions{margin-top:25px}
+@media(max-width:1100px){.strip-achievements>a.achievement{padding:18px 16px}}
 @media(max-width:900px){
   .strip-inner.strip-achievements{grid-template-columns:repeat(2,minmax(0,1fr))}
   .strip-achievements>a.achievement:nth-child(odd){padding-left:0}
   .strip-achievements>a.achievement:nth-child(even){border-right:0}
   .strip-achievements>a.achievement:nth-child(-n+2){border-bottom:1px solid var(--line)}
-  .profile-layout{grid-template-columns:1fr;gap:30px}
+  .hero.hero-with-bio{grid-template-columns:minmax(0,1fr) minmax(155px,220px);gap:24px}
+  .hero-bio p{font-size:14px}
 }
 @media(max-width:620px){
   .strip-achievements>a.achievement{padding:15px 12px;min-height:92px}
   .strip-achievements>a.achievement strong{font-size:28px}
   .strip-achievements>a.achievement span{font-size:10px}
-  .academic-profile{padding-bottom:40px}
-  .academic-profile+#news{padding-top:40px}
-  .profile-bio p{font-size:13px}
-  .profile-interests{padding:22px}
+  .hero.hero-with-bio{display:flex;flex-direction:column;gap:28px}
+  .hero-with-bio .hero-image-wrap{margin:0 auto}
+  .hero-bio p{font-size:13px;line-height:1.8}
 }
