@@ -377,3 +377,29 @@ html[data-theme="dark"] .contact-section{background:#23483f}
   .mentoring-fields article{padding:24px 21px}
   .mentoring-intro>a{white-space:normal}
 }
+
+/* Academic highlights: six linked metrics, responsive in both themes. */
+.hero-recognition{font-size:12px;line-height:1.7;color:var(--muted);margin-top:13px}
+.hero-recognition a{color:var(--green);text-decoration-color:var(--accent);text-underline-offset:3px;white-space:nowrap}
+.strip-inner.strip-achievements{grid-template-columns:repeat(6,minmax(0,1fr));padding:0;min-height:116px;align-items:stretch}
+.strip-achievements>a.achievement{display:flex;flex-direction:column;justify-content:center;justify-self:stretch;gap:6px;padding:18px 15px;border-right:1px solid var(--line);font-weight:400;min-width:0;transition:background .2s}
+.strip-achievements>a.achievement:first-child{padding-left:0}
+.strip-achievements>a.achievement:last-child{border-right:0}
+.strip-achievements>a.achievement:hover{background:var(--tint)}
+.strip-achievements>a.achievement strong{font-size:clamp(24px,2.3vw,32px);color:var(--ink);white-space:normal}
+.strip-achievements>a.achievement span{color:var(--muted);font-size:11px;line-height:1.5;margin:0}
+@media(max-width:1100px){
+  .strip-inner.strip-achievements{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .strip-achievements>a.achievement:nth-child(3n){border-right:0}
+  .strip-achievements>a.achievement:nth-child(-n+3){border-bottom:1px solid var(--line)}
+  .strip-achievements>a.achievement:nth-child(4){padding-left:0}
+}
+@media(max-width:620px){
+  .strip-inner.strip-achievements{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .strip-achievements>a.achievement{padding:16px 12px;min-height:100px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .strip-achievements>a.achievement:nth-child(odd){padding-left:0;border-right:1px solid var(--line)}
+  .strip-achievements>a.achievement:nth-child(even){padding-left:12px;border-right:0}
+  .strip-achievements>a.achievement:nth-child(n+5){border-bottom:0}
+  .strip-achievements>a.achievement strong{font-size:27px}
+  .strip-achievements>a.achievement span{font-size:10px}
+}
